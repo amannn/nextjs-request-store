@@ -18,10 +18,10 @@ app.prepare().then(() => {
       handle(req, res);
     });
   }).listen(port);
-});
 
-console.log(
-  `Server listening at http://localhost:${port} (${
-    dev ? 'development' : process.env.NODE_ENV
-  })`
-);
+  console.log(
+    `Server listening at http://localhost:${port} (${
+      dev ? 'development' : process.env.NODE_ENV
+    })`
+  );
+});
