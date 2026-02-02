@@ -1,11 +1,12 @@
 {
-  "name": "nextjs-app",
+  "name": "nextjs-request-store",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "next dev",
+    "dev": "node server.ts",
     "build": "next build",
-    "start": "next start"
+    "start": "NODE_ENV=production node server.ts"
   },
   "dependencies": {
     "next": "16.1.6",
